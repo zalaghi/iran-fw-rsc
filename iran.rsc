@@ -122,6 +122,7 @@
 /ip firewall address-list add list=IRAN address=31.184.128.0/18
 /ip firewall address-list add list=IRAN address=31.193.112.0/21
 /ip firewall address-list add list=IRAN address=31.193.186.0/24
+/ip firewall address-list add list=IRAN address=31.214.132.0/23
 /ip firewall address-list add list=IRAN address=31.214.146.0/23
 /ip firewall address-list add list=IRAN address=31.214.154.0/24
 /ip firewall address-list add list=IRAN address=31.214.168.0/21
@@ -482,7 +483,9 @@
 /ip firewall address-list add list=IRAN address=87.199.152.0/24
 /ip firewall address-list add list=IRAN address=87.199.154.0/24
 /ip firewall address-list add list=IRAN address=87.236.38.0/23
-/ip firewall address-list add list=IRAN address=87.236.208.0/21
+/ip firewall address-list add list=IRAN address=87.236.209.0/24
+/ip firewall address-list add list=IRAN address=87.236.210.0/23
+/ip firewall address-list add list=IRAN address=87.236.212.0/22
 /ip firewall address-list add list=IRAN address=87.247.168.0/21
 /ip firewall address-list add list=IRAN address=87.247.176.0/20
 /ip firewall address-list add list=IRAN address=87.248.128.0/23
@@ -865,6 +868,7 @@
 /ip firewall address-list add list=IRAN address=94.183.225.0/24
 /ip firewall address-list add list=IRAN address=94.183.237.0/24
 /ip firewall address-list add list=IRAN address=94.183.240.0/24
+/ip firewall address-list add list=IRAN address=94.183.248.0/24
 /ip firewall address-list add list=IRAN address=94.184.0.0/16
 /ip firewall address-list add list=IRAN address=94.199.0.0/24
 /ip firewall address-list add list=IRAN address=94.199.136.0/22
@@ -1822,6 +1826,7 @@
 /ip firewall address-list add list=IRAN address=193.228.90.0/23
 /ip firewall address-list add list=IRAN address=193.228.136.0/24
 /ip firewall address-list add list=IRAN address=193.228.168.0/23
+/ip firewall address-list add list=IRAN address=193.228.200.0/24
 /ip firewall address-list add list=IRAN address=193.242.125.0/24
 /ip firewall address-list add list=IRAN address=193.242.194.0/23
 /ip firewall address-list add list=IRAN address=193.242.208.0/24
@@ -1968,7 +1973,6 @@
 /ip firewall address-list add list=IRAN address=212.16.64.0/21
 /ip firewall address-list add list=IRAN address=212.16.72.0/22
 /ip firewall address-list add list=IRAN address=212.16.76.0/23
-/ip firewall address-list add list=IRAN address=212.16.79.0/24
 /ip firewall address-list add list=IRAN address=212.16.80.0/22
 /ip firewall address-list add list=IRAN address=212.16.84.0/23
 /ip firewall address-list add list=IRAN address=212.16.86.0/24
